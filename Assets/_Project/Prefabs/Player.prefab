@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8228375957347301863}
   - component: {fileID: 1583152070217319707}
   - component: {fileID: 8679358675841145746}
-  - component: {fileID: 2988836729369686402}
+  - component: {fileID: 5120934478120934417}
   - component: {fileID: 1989657109132873139}
   - component: {fileID: 2660367808111953683}
   - component: {fileID: 6949980152040397832}
@@ -94,8 +94,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &2988836729369686402
-CapsuleCollider:
+--- !u!143 &5120934478120934417
+CharacterController:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -109,13 +109,15 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
+  serializedVersion: 3
   m_Height: 2
-  m_Direction: 1
+  m_Radius: 0.5
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &1989657109132873139
 MonoBehaviour:
@@ -237,3 +239,7 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: 1989657109132873139}
   _networkObjectCache: {fileID: 0}
   moveSpeed: 5
+  sprintSpeed: 8
+  jumpHeight: 1.3
+  gravity: -20
+  mouseSensitivity: 0.1
