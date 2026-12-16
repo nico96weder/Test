@@ -303,6 +303,7 @@ GameObject:
   - component: {fileID: 961739752}
   - component: {fileID: 961739751}
   - component: {fileID: 961739750}
+  - component: {fileID: 961739754}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -422,12 +423,30 @@ Transform:
   m_GameObject: {fileID: 961739749}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalPosition: {x: 0, y: 1.7, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &961739754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961739749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 547e9090bf5895849a2965ce001c2035, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::tpcam
+  geschwindigkeit: 5
+  sprint: 10
+  sensitivitaet: 0.2
+  sprunghoehe: 1.5
+  schwerkraft: -9.81
+  bodenhoehe: 1.7
 --- !u!1 &1133293054
 GameObject:
   m_ObjectHideFlags: 0
@@ -440,7 +459,6 @@ GameObject:
   - component: {fileID: 1133293058}
   - component: {fileID: 1133293057}
   - component: {fileID: 1133293056}
-  - component: {fileID: 1133293055}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -448,19 +466,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1133293055
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1133293054}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 959c9c56d616eb740847c95d28e87e0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WuerfelBewegung
-  geschwindigkeit: 5
 --- !u!65 &1133293056
 BoxCollider:
   m_ObjectHideFlags: 0
