@@ -2,8 +2,11 @@
   <Project Path="FishNet.Runtime.csproj" />
   <Project Path="FishNet.Codegen.Cecil.csproj" />
   <Project Path="GameKit.Dependencies.csproj" />
+  <Project Path="FishPunch.Samples.csproj" />
   <Project Path="Unity.FishNet.Codegen.csproj" />
   <Project Path="FishNet.Demos.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="FishPunch.Samples.QuickStart.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="FishPunch.Samples.Lobbies.csproj" />
 </Solution>

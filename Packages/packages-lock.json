@@ -17,6 +17,13 @@
       },
       "hash": "81542a7e86292b5c4c21b1782c5af23b567f45ce"
     },
+    "com.maxkratt.fishpunch": {
+      "version": "https://github.com/maxkratt/fishpunch.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "f3f5a9c3d33d3ccd286898f085e663574eb96a9c"
+    },
     "com.unity.ai.navigation": {
       "version": "2.0.17",
       "depth": 0,
